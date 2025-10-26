@@ -3,11 +3,10 @@ import {navLinks} from "../constants/index.js";
 
 const Navbar = () => {
     return (
-        <>
+
             <header>
                 <nav>
                     <img src="/logo.svg" alt="Apple logo"/>
-
                     <ul>
                         {
                             navLinks.map(({label}) => (
@@ -29,7 +28,6 @@ const Navbar = () => {
                 </nav>
 
             </header>
-        </>
     )
 }
 export default Navbar
